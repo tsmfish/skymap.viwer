@@ -43,8 +43,8 @@ def parse_args() -> argparse.Namespace:
     )
     parser.add_argument(
         "-u", "--url",
-        default="http://192.168.22.73:1141",
-        help="Site URL for the GET request (default: http://192.168.22.73:1141)",
+        default="http://127.0.0.1:5000",
+        help="Site URL for the GET request (default: http://127.0.0.1:5000)",
     )
     parser.add_argument(
         "-t", "--timeout",
